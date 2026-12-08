@@ -1,0 +1,19 @@
+{
+  "name": "campus-placement-backend",
+  "version": "1.0.0",
+  "description": "REST API backend for Campus Placement Management System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0",
+    "ws": "^8.23.0"
+  }
+}
